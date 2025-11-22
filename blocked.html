@@ -1,0 +1,8 @@
+<!doctype html><html><body>
+<h2>Blocked Site</h2>
+<p>This site is in the monitored list.</p>
+<button id="proceed">Proceed</button>
+<script>
+document.getElementById('proceed').onclick=()=>chrome.runtime.sendMessage({type:'proceedToSite'});
+</script>
+</body></html>
